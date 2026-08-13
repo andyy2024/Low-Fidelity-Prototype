@@ -1,4 +1,4 @@
-﻿import { ArrowRight, Bookmark, ChevronRight, Package, Settings, UserCircle2 } from "lucide-react";
+﻿import { ArrowRight, ArrowLeft, Bookmark, ChevronRight, Package, Settings, UserCircle2 } from "lucide-react";
 
 type Props = { navigate: (screen: string) => void };
 
@@ -40,6 +40,10 @@ export default function Profile({ navigate }: Props) {
           </button>
         ))}
       </div>
+
+      <button className="rounded-full bg-slate-200 p-2 mt-5" onClick={() => navigate('Home')}>
+        <ArrowLeft className="h-4 w-4"/>
+      </button>
 
       <div className="mt-auto text-center text-xs text-text-muted">Prototype — navigation only</div>
     </div>
