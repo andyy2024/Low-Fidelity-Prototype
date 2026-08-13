@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  /* === Rose + Indigo === */
+
+  /* Primary — Rose */
+  --color-primary: oklch(64.5% 0.246 16.439);        /* rose-500 */
+  --color-primary-light: oklch(94.1% 0.03 12.58);    /* rose-100 */
+  --color-primary-dark: oklch(58.6% 0.253 17.585);   /* rose-600 */
+
+  /* Secondary — Indigo */
+  --color-secondary: oklch(58.5% 0.233 277.117);     /* indigo-500 */
+  --color-secondary-light: oklch(70.2% 0.183 293.541); /* violet-400 */
+  --color-secondary-dark: oklch(51.1% 0.262 276.966); /* indigo-600 */
+
+  /* Dark / Text */
+  --color-dark: oklch(27.8% 0.033 256.848);          /* indigo-950 */
+  --color-text: oklch(20.8% 0.042 265.755);           /* slate-900 */
+  --color-text-muted: oklch(44.6% 0.043 257.281);     /* slate-600 */
+
+  /* Backgrounds */
+  --color-background: oklch(98.4% 0.003 247.858);    /* slate-50 */
+  --color-surface: oklch(100% 0 0);                   /* white */
+  --color-surface-muted: oklch(96.8% 0.007 247.896);  /* slate-100 */
+
+  /* Borders */
+  --color-border: oklch(92.9% 0.013 255.508);        /* slate-200 */
+
+  /* States */
+  --color-success: oklch(69.6% 0.17 162.48);          /* emerald-500 */
+  --color-warning: oklch(76.9% 0.188 70.08);          /* amber-500 */
+  --color-error: oklch(63.7% 0.237 25.331);            /* red-500 */
+}
